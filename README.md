@@ -1,5 +1,5 @@
 # TopoPlot
-Create beautiful topographic maps with of sample locations.
+Create beautiful topographic maps and plot point locations.
 
 TopoPlot is an easy to use tool to create topographic maps of any region of the world using either country names, or specific coordinates. The map is coloured by elevation, and can be customised using any of the colourgradients available in matplotlib. Sample or population coordinates are plotted on top of the topographic map. These are plotted in black by default with a random marker shape assigned for each population, or they can be customised with a user provided input file. 
 
